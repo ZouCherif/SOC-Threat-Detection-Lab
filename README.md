@@ -29,6 +29,14 @@ All nine screenshots referenced in this document are expected in the repository'
 
 > **Scope:** All IP addresses belong to a private virtual laboratory. Attack examples target only owned or explicitly authorized lab resources.
 
+## Start here
+
+- [Architecture](#2-technical-architecture) and [centralized telemetry](#5-centralized-network-telemetry--suricata-and-wazuh).
+- [Custom detection rules](#6-detection-engineering--custom-wazuh-rules) and [tested containment mechanism](#9-automated-response--wazuh-active-response).
+- [Detection quality and evidence limitations](#11-detection-quality-reproducibility-and-limitations).
+
+This is my earlier hybrid SOC project. The ongoing [SOC Engineering Lab](https://github.com/ZouCherif/SOC-Engineering-Lab) is a separate, more structured environment. Results from this repository are not claimed as completed features of the newer lab.
+
 ## 1. Context and business objectives
 
 Modern SOC teams do more than install intrusion detection software: they must collect usable telemetry from heterogeneous assets, recognize meaningful threats, reconstruct the events surrounding an alert and select responses appropriate to the risk. This project models that workflow in a compact virtual enterprise environment.
